@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sapa Indigo Inn — Boutique Mini Hotel in Sa Pa</title>
+<meta name="description" content="A boutique mini hotel in the heart of Sa Pa, Vietnam. Warm bamboo rooms with mountain views, 4.3km from Fansipan cable car. Rated 8.5 by 244 guests.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* dominant accent: deep indigo — matches the brand name AND the real navy bed-runner stripe already used in the rooms */
+    --indigo-950:#1c2340;
+    --indigo-800:#2d3660;
+    --indigo-600:#4a5484;
+    /* ground: warm honey/wood, matched to the real bamboo-and-timber interiors, not a generic cool grey */
+    --wood-50:#f6efe2;
+    --wood-100:#eee2cc;
+    --wood-300:#c9aa78;
+    --linen:#fbf7ef;
+    --ink:#2a2115;
+  }
+  *{box-sizing:border-box;}
+  body{
+    font-family:'Work Sans',system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--wood-50);
+    margin:0;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{font-family:'Fraunces',Georgia,serif;font-optical-sizing:auto;text-wrap:balance;}
+  .eyebrow{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;}
+  .placeholder-img{
+    background:
+      linear-gradient(135deg, var(--wood-300) 25%, transparent 25%) -10px 0/20px 20px,
+      linear-gradient(225deg, var(--wood-300) 25%, transparent 25%) -10px 0/20px 20px,
+      linear-gradient(315deg, var(--wood-300) 25%, transparent 25%) 0 0/20px 20px,
+      linear-gradient(45deg, var(--wood-300) 25%, var(--wood-100) 25%) 0 0/20px 20px;
+    display:flex;align-items:center;justify-content:center;color:#6b5a35;font-size:.7rem;letter-spacing:.04em;text-transform:uppercase;text-align:center;padding:1rem;
+  }
+  .real-photo{position:relative;}
+  .real-tag{
+    position:absolute;top:.75rem;left:.75rem;background:var(--indigo-950);color:#fff;font-size:.62rem;
+    letter-spacing:.05em;text-transform:uppercase;padding:3px 9px;z-index:2;
+  }
+  .tag-missing{
+    background:#fff;border:1px solid #d9c9a8;color:#8a5a1e;font-size:.65rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;
+    padding:3px 10px;display:inline-block;margin-bottom:.75rem;
+  }
+  .btn{
+    display:inline-block;padding:.9rem 2rem;font-size:.85rem;letter-spacing:.02em;font-weight:500;
+    border:1px solid transparent;transition:background .2s ease,color .2s ease,border-color .2s ease;cursor:pointer;
+  }
+  .btn-primary{background:var(--indigo-950);color:#fff;}
+  .btn-primary:hover{background:var(--indigo-800);}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+  .btn-ghost:hover{background:#fff;color:var(--indigo-950);}
+  .rule{width:40px;height:2px;background:var(--indigo-950);}
+  img{max-width:100%;display:block;object-fit:cover;}
+  @media (prefers-reduced-motion: no-preference){
+    .fade-up{animation:fadeUp .7s ease both;}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:none;}}
+  }
+  .nav-links{display:flex;}
+  .mobile-menu{display:none;}
+  #mobileCta{display:none;}
+  @media (max-width:860px){
+    .nav-links{display:none;}
+    .menu-toggle{display:block !important;}
+    .mobile-menu.open{
+      display:flex;flex-direction:column;gap:0;
+      padding:0 1.5rem 1rem;border-top:1px solid var(--wood-100);
+      background:var(--wood-50);
+    }
+    .mobile-menu a{padding:.85rem 0;border-bottom:1px solid var(--wood-100);}
+    #mobileCta{display:block;}
+    .grid-cols-2, .grid-cols-3, .grid-cols-4{grid-template-columns:1fr !important;}
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header style="position:fixed;top:0;left:0;right:0;z-index:40;background:rgba(246,239,226,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--wood-100);">
+  <div style="max-width:1280px;margin:0 auto;padding:1rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;">
+    <a href="#" class="display" style="font-size:1.5rem;color:var(--indigo-950);text-decoration:none;letter-spacing:.01em;flex-shrink:0;">Sapa Indigo Inn</a>
+    <nav class="nav-links" style="gap:2rem;font-size:.85rem;">
+      <a href="#rooms" style="color:var(--ink);text-decoration:none;">Rooms</a>
+      <a href="#why" style="color:var(--ink);text-decoration:none;">Why Stay Here</a>
+      <a href="#discover" style="color:var(--ink);text-decoration:none;">Discover Sa Pa</a>
+      <a href="#reviews" style="color:var(--ink);text-decoration:none;">Reviews</a>
+      <a href="#contact" style="color:var(--ink);text-decoration:none;">Contact</a>
+    </nav>
+    <button class="menu-toggle" onclick="document.getElementById('mobileMenu').classList.toggle('open')" aria-label="Menu" style="display:none;background:none;border:1px solid var(--indigo-950);border-radius:4px;width:2.25rem;height:2.25rem;font-size:1.1rem;color:var(--indigo-950);flex-shrink:0;">☰</button>
+    <a href="#book" class="btn btn-primary" style="padding:.6rem 1.4rem;font-size:.8rem;flex-shrink:0;">Book Now</a>
+  </div>
+  <nav id="mobileMenu" class="mobile-menu">
+    <a href="#rooms" style="color:var(--ink);text-decoration:none;">Rooms</a>
+    <a href="#why" style="color:var(--ink);text-decoration:none;">Why Stay Here</a>
+    <a href="#discover" style="color:var(--ink);text-decoration:none;">Discover Sa Pa</a>
+    <a href="#reviews" style="color:var(--ink);text-decoration:none;">Reviews</a>
+    <a href="#contact" style="color:var(--ink);text-decoration:none;">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="real-photo" style="position:relative;height:100vh;min-height:600px;display:flex;align-items:flex-end;overflow:hidden;">
+  <span class="real-tag">Ảnh thật — phòng nghỉ tại Sapa Indigo Inn</span>
+  <img src="images/hero-indigo-room.jpg" alt="Room with indigo-striped bed runner at Sapa Indigo Inn" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+  <div style="position:absolute;inset:0;background:linear-gradient(0deg, var(--indigo-950) 0%, rgba(28,35,64,.35) 55%, rgba(28,35,64,.05) 100%);"></div>
+  <div class="fade-up" style="position:relative;max-width:1280px;margin:0 auto;padding:0 1.5rem 6rem;width:100%;color:#fff;">
+    <p class="eyebrow" style="color:var(--wood-100);margin-bottom:1rem;">Sa Pa, Vietnam · 689B Điện Biên Phủ</p>
+    <h1 class="display" style="font-size:clamp(2.5rem,6vw,4.5rem);font-weight:500;margin:0 0 1rem;max-width:34rem;line-height:1.08;">A Quiet Room Above the Clouds</h1>
+    <p style="max-width:30rem;color:rgba(255,255,255,.85);margin:0 0 .5rem;line-height:1.6;">A boutique mini hotel at the edge of Sa Pa's mountain mist — bamboo-warm rooms, real mountain views, and a slower pace.</p>
+    <p style="max-width:30rem;color:rgba(255,255,255,.7);margin:0 0 2rem;font-size:.85rem;">★ 8.5/10 · 244 verified guest reviews</p>
+    <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+      <a href="#book" class="btn btn-primary">Check Availability</a>
+      <a href="#rooms" class="btn btn-ghost">View Rooms</a>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING WIDGET -->
+<section id="book" style="position:relative;z-index:30;margin-top:-2.5rem;">
+  <div style="max-width:1024px;margin:0 auto;padding:0 1.5rem;">
+    <div class="grid-cols-2" style="background:#fff;box-shadow:0 20px 40px -12px rgba(28,35,64,.25);padding:1.75rem;display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;">
+      <div>
+        <label class="eyebrow" style="display:block;color:var(--indigo-600);margin-bottom:.4rem;">Check In</label>
+        <input type="date" style="width:100%;border:1px solid var(--wood-100);padding:.6rem .7rem;font-size:.9rem;font-family:inherit;">
+      </div>
+      <div>
+        <label class="eyebrow" style="display:block;color:var(--indigo-600);margin-bottom:.4rem;">Check Out</label>
+        <input type="date" style="width:100%;border:1px solid var(--wood-100);padding:.6rem .7rem;font-size:.9rem;font-family:inherit;">
+      </div>
+      <div>
+        <label class="eyebrow" style="display:block;color:var(--indigo-600);margin-bottom:.4rem;">Guests</label>
+        <select style="width:100%;border:1px solid var(--wood-100);padding:.6rem .7rem;font-size:.9rem;font-family:inherit;">
+          <option>1 Adult</option><option>2 Adults</option><option>3 Adults</option><option>4 Adults</option>
+        </select>
+      </div>
+      <button class="btn btn-primary" style="width:100%;">Search Rooms</button>
+    </div>
+    <p style="text-align:center;font-size:.75rem;color:rgba(42,33,21,.55);margin-top:.9rem;letter-spacing:.02em;">
+      Accepted payment: <strong>VietQR bank transfer (SePay)</strong> · <strong>Visa / Mastercard</strong> via PayPal · <strong>Cash</strong> on arrival
+    </p>
+  </div>
+</section>
+
+<!-- WELCOME -->
+<section id="why" style="max-width:760px;margin:0 auto;padding:7rem 1.5rem 4rem;text-align:center;">
+  <h2 class="display" style="font-size:clamp(2rem,4vw,2.75rem);color:var(--indigo-950);margin:.25rem 0 1.25rem;font-weight:500;">Welcome to Sapa Indigo Inn</h2>
+  <p style="color:rgba(42,33,21,.75);line-height:1.75;">
+    Nestled in the heart of Sa Pa, Sapa Indigo Inn is a warm and welcoming boutique mini hotel where comfort meets local charm. We created this place with the hope that every guest can enjoy a peaceful stay in Sa Pa, be welcomed with the warmth of our family, and experience the beauty of the mountains, the rich local culture, and the people who call this region home. Whether you're here to explore the breathtaking rice terraces, discover the traditions of Sa Pa's ethnic communities, or simply relax and unwind, we hope Sapa Indigo Inn will become your home away from home.
+  </p>
+</section>
+
+<!-- WHY STAY HERE — pulled from real Booking.com highlights -->
+<section class="grid-cols-3" style="max-width:1120px;margin:0 auto;padding:0 1.5rem 6rem;display:grid;grid-template-columns:repeat(3,1fr);gap:3rem;">
+  <div>
+    <div class="rule" style="margin-bottom:1.25rem;"></div>
+    <h3 class="display" style="font-size:1.5rem;color:var(--indigo-950);margin:0 0 .5rem;font-weight:500;">4.3km to Fansipan</h3>
+    <p style="font-size:.9rem;color:rgba(42,33,21,.65);line-height:1.6;">Close to Sa Pa Lake, Sa Pa Bus Station and Ham Rong Garden — walk into town or catch the cable car within minutes.</p>
+  </div>
+  <div>
+    <div class="rule" style="margin-bottom:1.25rem;"></div>
+    <h3 class="display" style="font-size:1.5rem;color:var(--indigo-950);margin:0 0 .5rem;font-weight:500;">Real Mountain Views</h3>
+    <p style="font-size:.9rem;color:rgba(42,33,21,.65);line-height:1.6;">Bamboo-framed windows open onto Sa Pa's valley and mountains — several rooms come with a private balcony.</p>
+  </div>
+  <div>
+    <div class="rule" style="margin-bottom:1.25rem;"></div>
+    <h3 class="display" style="font-size:1.5rem;color:var(--indigo-950);margin:0 0 .5rem;font-weight:500;">Free Parking & Wi-Fi</h3>
+    <p style="font-size:.9rem;color:rgba(42,33,21,.65);line-height:1.6;">Free private parking, free Wi-Fi (8.8/10 by guests), and a pet-friendly welcome for travelers with dogs or cats.</p>
+  </div>
+</section>
+
+<!-- AMENITIES + ROOMS — official structure provided by Boss (2026-07-19), supersedes earlier Booking.com naming -->
+<section style="max-width:1280px;margin:0 auto;padding:6rem 1.5rem 0;">
+  <div style="text-align:center;margin-bottom:1rem;">
+    <h2 class="display" style="font-size:clamp(2rem,4vw,2.75rem);color:var(--indigo-950);margin:.25rem 0 0;font-weight:500;">In Every Room</h2>
+    <p style="color:rgba(42,33,21,.65);max-width:34rem;margin:.75rem auto 0;">Air conditioning, free high-speed Wi-Fi, private bathroom with hot water, hair dryer, complimentary toiletries and bottled water, slippers, and a clothes rack.</p>
+  </div>
+</section>
+
+<section id="rooms" style="background:var(--linen);padding:4rem 0 6rem;margin-top:3rem;">
+  <div style="max-width:1280px;margin:0 auto;padding:0 1.5rem;">
+    <div style="text-align:center;margin-bottom:1rem;">
+      <span class="tag-missing">GIÁ CẦN BOSS XÁC NHẬN CHO 4/5 LOẠI</span>
+      <h2 class="display" style="font-size:clamp(2rem,4vw,2.75rem);color:var(--indigo-950);margin:.25rem 0 0;font-weight:500;">Room Categories</h2>
+      <p style="color:rgba(42,33,21,.6);font-size:.85rem;margin-top:.5rem;">12 rooms across 5 categories</p>
+    </div>
+    <div class="grid-cols-3" style="display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:3rem;">
+
+      <div style="border:1px solid var(--wood-100);background:#fff;">
+        <div class="real-photo" style="height:14rem;overflow:hidden;"><span class="real-tag">Ảnh thật (tạm ướm)</span><img src="images/gallery-room-orange-macrame.jpg" alt="Standard Double Room" style="width:100%;height:100%;object-fit:cover;"></div>
+        <div style="padding:1.5rem;">
+          <h3 class="display" style="font-size:1.3rem;color:var(--indigo-950);margin:0 0 .25rem;font-weight:500;">Standard Double Room</h3>
+          <p style="font-size:.8rem;color:rgba(42,33,21,.55);margin:0 0 .75rem;">2 rooms · one double bed</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span style="color:var(--indigo-950);font-weight:600;">[Giá/đêm]</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="border:1px solid var(--wood-100);background:#fff;">
+        <div class="real-photo" style="height:14rem;overflow:hidden;"><span class="real-tag">Ảnh thật (tạm ướm)</span><img src="images/gallery-room-mustard-shelf.jpg" alt="Superior Double Room" style="width:100%;height:100%;object-fit:cover;"></div>
+        <div style="padding:1.5rem;">
+          <h3 class="display" style="font-size:1.3rem;color:var(--indigo-950);margin:0 0 .25rem;font-weight:500;">Superior Double Room</h3>
+          <p style="font-size:.8rem;color:rgba(42,33,21,.55);margin:0 0 .75rem;">2 rooms · large window with natural light</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span style="color:var(--indigo-950);font-weight:600;">[Giá/đêm]</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="border:1px solid var(--wood-100);background:#fff;">
+        <div class="real-photo" style="height:14rem;overflow:hidden;"><span class="real-tag">Ảnh thật</span><img src="images/room-queen-balcony.jpg" alt="Deluxe Double Room with Balcony" style="width:100%;height:100%;object-fit:cover;"></div>
+        <div style="padding:1.5rem;">
+          <h3 class="display" style="font-size:1.3rem;color:var(--indigo-950);margin:0 0 .25rem;font-weight:500;">Deluxe Double Room with Balcony</h3>
+          <p style="font-size:.8rem;color:rgba(42,33,21,.55);margin:0 0 .75rem;">2 rooms · private balcony · wooden bathtub</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span style="color:var(--indigo-950);font-weight:600;">500.000đ/đêm*</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="border:1px solid var(--wood-100);background:#fff;">
+        <div class="real-photo" style="height:14rem;overflow:hidden;"><span class="real-tag">Ảnh thật (tạm ướm)</span><img src="images/gallery-room-twin-bamboo.jpg" alt="Deluxe Mountain View Room" style="width:100%;height:100%;object-fit:cover;"></div>
+        <div style="padding:1.5rem;">
+          <h3 class="display" style="font-size:1.3rem;color:var(--indigo-950);margin:0 0 .25rem;font-weight:500;">Deluxe Mountain View Room</h3>
+          <p style="font-size:.8rem;color:rgba(42,33,21,.55);margin:0 0 .75rem;">4 rooms · mountain view · wooden bathtub</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span style="color:var(--indigo-950);font-weight:600;">550.000đ/đêm*</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="border:1px solid var(--wood-100);background:#fff;">
+        <div class="real-photo" style="height:14rem;overflow:hidden;"><span class="real-tag">Ảnh thật (tạm ướm)</span><img src="images/room-king-view.jpg" alt="Family Mountain View Room" style="width:100%;height:100%;object-fit:cover;"></div>
+        <div style="padding:1.5rem;">
+          <h3 class="display" style="font-size:1.3rem;color:var(--indigo-950);margin:0 0 .25rem;font-weight:500;">Family Mountain View Room</h3>
+          <p style="font-size:.8rem;color:rgba(42,33,21,.55);margin:0 0 .75rem;">2 rooms · spacious family room · mountain view</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span style="color:var(--indigo-950);font-weight:600;">700.000đ/đêm*</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <p style="text-align:center;font-size:.8rem;color:rgba(42,33,21,.5);margin-top:2rem;">*Giá 3 phòng này là số cũ Boss cho trước khi có danh sách phòng chính thức — em ướm tạm theo đặc điểm gần khớp nhất (ban công/view núi), CHƯA chắc đúng 100% với tên phòng mới. Standard &amp; Superior Double chưa có giá. Boss xác nhận lại giúp em cho cả 5 loại.<br>Ảnh đánh dấu "tạm ướm" là ảnh phòng thật của Sapa Indigo Inn nhưng chưa xác nhận đúng phòng nào trong 5 loại trên.</p>
+  </div>
+</section>
+
+<!-- GALLERY — more real interiors, not yet matched to a specific room type -->
+<section style="max-width:1280px;margin:0 auto;padding:6rem 1.5rem 0;">
+  <div style="text-align:center;margin-bottom:1rem;">
+    <span class="tag-missing">ẢNH THẬT — CHƯA RÕ THUỘC PHÒNG NÀO</span>
+    <h2 class="display" style="font-size:clamp(2rem,4vw,2.75rem);color:var(--indigo-950);margin:.25rem 0 0;font-weight:500;">More Real Interiors</h2>
+  </div>
+  <div class="grid-cols-3" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:3rem;">
+    <div class="real-photo" style="height:16rem;overflow:hidden;"><span class="real-tag">Ảnh thật</span><img src="images/gallery-room-orange-macrame.jpg" alt="Boho-style room with macrame wall hanging" style="width:100%;height:100%;object-fit:cover;"></div>
+    <div class="real-photo" style="height:16rem;overflow:hidden;"><span class="real-tag">Ảnh thật</span><img src="images/gallery-room-mustard-shelf.jpg" alt="Room with mustard accent wall" style="width:100%;height:100%;object-fit:cover;"></div>
+    <div class="real-photo" style="height:16rem;overflow:hidden;"><span class="real-tag">Ảnh thật</span><img src="images/gallery-room-breakfast-tray.jpg" alt="Room with breakfast tray on the bed" style="width:100%;height:100%;object-fit:cover;"></div>
+    <div class="real-photo" style="height:16rem;overflow:hidden;"><span class="real-tag">Ảnh thật</span><img src="images/gallery-room-red-runner.jpg" alt="Room with red and indigo textile bed runner" style="width:100%;height:100%;object-fit:cover;"></div>
+    <div class="real-photo" style="height:16rem;overflow:hidden;"><span class="real-tag">Ảnh thật</span><img src="images/bathroom.jpg" alt="Bathroom with wooden tub and mountain view" style="width:100%;height:100%;object-fit:cover;"></div>
+  </div>
+</section>
+
+<!-- DISCOVER SAPA -->
+<section id="discover" style="max-width:1280px;margin:0 auto;padding:6rem 1.5rem;">
+  <div style="text-align:center;margin-bottom:3.5rem;">
+    <h2 class="display" style="font-size:clamp(2rem,4vw,2.75rem);color:var(--indigo-950);font-weight:500;margin:0 0 .75rem;">Discover Sa Pa</h2>
+    <p style="color:rgba(42,33,21,.65);max-width:34rem;margin:0 auto;">Rice terraces, misty mountains, and Hmong indigo-dye villages — all within reach of your room.</p>
+  </div>
+  <div class="grid-cols-3" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;">
+    <div class="real-photo" style="height:16rem;overflow:hidden;"><span class="real-tag">Ảnh thật</span><img src="images/discover-rice-terraces.jpg" alt="Terraced rice fields near Sa Pa at sunrise" style="width:100%;height:100%;object-fit:cover;"></div>
+    <div class="real-photo" style="height:16rem;overflow:hidden;"><span class="real-tag">Ảnh thật</span><img src="images/discover-guest-hmong.jpg" alt="Guest experiencing local Hmong culture in Sa Pa" style="width:100%;height:100%;object-fit:cover;"></div>
+    <div class="real-photo" style="height:16rem;overflow:hidden;"><span class="real-tag">Ảnh thật</span><img src="images/discover-fansipan.jpg" alt="Sunrise view from the Fansipan summit" style="width:100%;height:100%;object-fit:cover;"></div>
+  </div>
+</section>
+
+<!-- AMENITIES strip — real, from Booking.com -->
+<section style="background:var(--indigo-950);padding:3rem 0;">
+  <div style="max-width:1280px;margin:0 auto;padding:0 1.5rem;display:flex;flex-wrap:wrap;gap:2.5rem;justify-content:center;color:#fff;font-size:.85rem;">
+    <span>Wifi miễn phí (8.8/10)</span>
+    <span>·</span><span>Chỗ đỗ xe riêng miễn phí</span>
+    <span>·</span><span>Thân thiện thú cưng</span>
+    <span>·</span><span>Sân thượng / hiên</span>
+    <span>·</span><span>Phòng gia đình</span>
+    <span>·</span><span>Ấm đun nước điện</span>
+  </div>
+</section>
+
+<!-- REVIEWS — real quotes from Booking.com -->
+<section id="reviews" style="background:var(--linen);color:var(--ink);padding:6rem 0;">
+  <div style="max-width:960px;margin:0 auto;padding:0 1.5rem;text-align:center;">
+    <span class="tag-missing">TRÍCH THẬT TỪ BOOKING.COM — 244 ĐÁNH GIÁ, 8.5/10</span>
+    <h2 class="display" style="font-size:clamp(2rem,4vw,2.75rem);font-weight:500;margin:.25rem 0 3rem;color:var(--indigo-950);">What Our Guests Say</h2>
+    <div class="grid-cols-3" style="display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;text-align:left;">
+      <div style="background:#fff;border:1px solid var(--wood-100);padding:1.5rem;">
+        <p style="font-size:.88rem;color:rgba(42,33,21,.85);line-height:1.6;margin:0 0 1rem;">"Phòng sạch sẽ thơm tho, anh chị chủ nhiệt tình giúp mình checkin sớm."</p>
+        <p style="font-size:.75rem;color:rgba(42,33,21,.5);margin:0;">— Hương, Việt Nam</p>
+      </div>
+      <div style="background:#fff;border:1px solid var(--wood-100);padding:1.5rem;">
+        <p style="font-size:.88rem;color:rgba(42,33,21,.85);line-height:1.6;margin:0 0 1rem;">"View thực sự rất đẹp, chị chủ rất dễ thương, có phòng chờ cho khách ngủ nghỉ."</p>
+        <p style="font-size:.75rem;color:rgba(42,33,21,.5);margin:0;">— Trâm, Việt Nam</p>
+      </div>
+      <div style="background:#fff;border:1px solid var(--wood-100);padding:1.5rem;">
+        <p style="font-size:.88rem;color:rgba(42,33,21,.85);line-height:1.6;margin:0 0 1rem;">"Chủ nhà nhiệt tình tốt bụng, chỉ dẫn tận tình các điểm tham quan."</p>
+        <p style="font-size:.75rem;color:rgba(42,33,21,.5);margin:0;">— Huong, Cộng hoà Séc</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / FOOTER -->
+<footer id="contact" style="background:var(--wood-50);padding:5rem 0 2rem;border-top:1px solid var(--wood-100);">
+  <div class="grid-cols-3" style="max-width:1280px;margin:0 auto;padding:0 1.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:3rem;margin-bottom:4rem;">
+    <div>
+      <h3 class="display" style="font-size:1.5rem;color:var(--indigo-950);margin:0 0 1rem;font-weight:500;">Sapa Indigo Inn</h3>
+      <p style="font-size:.85rem;color:rgba(42,33,21,.7);margin:.2rem 0;">689B Điện Biên Phủ, Sa Pa, Lào Cai</p>
+      <p style="font-size:.85rem;color:rgba(42,33,21,.7);margin:.2rem 0;">Phone: 0975 546 508</p>
+      <p style="font-size:.85rem;color:rgba(42,33,21,.7);margin:.2rem 0;">Zalo / WhatsApp: 0975 546 508</p>
+      <p style="font-size:.85rem;color:rgba(42,33,21,.7);margin:.2rem 0;">Email: booking@sapaindigoinn.com</p>
+    </div>
+    <div>
+      <h4 class="eyebrow" style="color:var(--indigo-600);margin:0 0 1rem;">Quick Links</h4>
+      <ul style="list-style:none;padding:0;margin:0;font-size:.85rem;color:rgba(42,33,21,.7);display:flex;flex-direction:column;gap:.6rem;">
+        <li><a href="#rooms" style="color:inherit;text-decoration:none;">Rooms & Rates</a></li>
+        <li><a href="#discover" style="color:inherit;text-decoration:none;">Discover Sa Pa</a></li>
+        <li><a href="#" style="color:inherit;text-decoration:none;">Transport</a></li>
+        <li><a href="#" style="color:inherit;text-decoration:none;">Blog</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="eyebrow" style="color:var(--indigo-600);margin:0 0 1rem;">Follow Us</h4>
+      <p style="font-size:.85rem;color:rgba(42,33,21,.7);">[Link Facebook / Instagram / YouTube — chưa có]</p>
+    </div>
+  </div>
+  <div style="max-width:1280px;margin:0 auto;padding:1.5rem 1.5rem 0;border-top:1px solid var(--wood-100);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;font-size:.75rem;color:rgba(42,33,21,.45);">
+    <span>© 2026 Sapa Indigo Inn. All rights reserved.</span>
+    <span>Bản demo Phase 2 (v2) — ảnh/review/tiện nghi thật từ Booking.com, giá & câu chuyện thương hiệu vẫn chờ Boss xác nhận.</span>
+  </div>
+</footer>
+
+<a href="#book" class="btn btn-primary" style="position:fixed;bottom:1rem;left:1rem;right:1rem;z-index:50;text-align:center;" id="mobileCta">Book Now</a>
+</body>
+</html>
